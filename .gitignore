@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+.flaskenv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Python notebook checkpoints
+.ipynb_checkpoints/
+
+# Local tooling
+.cursor/
+
+# Model artifacts
+*.pkl
+
+# Node/npm (if any future frontend tooling)
+node_modules/
+
